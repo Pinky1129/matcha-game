@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif-jp: 'Noto Serif TC', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+    --font-sans-ui: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+    --font-mono-num: 'JetBrains Mono', monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #f4efe4;
+    color: #24211c;
+    font-family: var(--font-sans-ui);
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+  }
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif-jp);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono-num);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Washi frosted surfaces without CSS backdrop-filter over WebGL */
+.washi-panel {
+  background-color: rgba(251, 248, 241, 0.93);
+  border: 1px solid rgba(92, 75, 52, 0.16);
+  box-shadow: 0 12px 32px -8px rgba(42, 34, 22, 0.14);
+}
+
+.washi-panel-strong {
+  background-color: rgba(252, 249, 244, 0.97);
+  border: 1px solid rgba(92, 75, 52, 0.2);
+  box-shadow: 0 18px 44px -10px rgba(36, 30, 20, 0.18);
+}
+
+.vermilion-seal {
+  border: 2.5px solid #c43b2b;
+  color: #c43b2b;
+  background-color: rgba(251, 248, 241, 0.95);
+  box-shadow: inset 0 0 0 1px rgba(196, 59, 43, 0.35);
+}
+
+/* Custom subtle scrollbars for modals */
+.washi-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.washi-scroll::-webkit-scrollbar-track {
+  background: rgba(92, 75, 52, 0.05);
+}
+.washi-scroll::-webkit-scrollbar-thumb {
+  background: rgba(92, 75, 52, 0.25);
+  border-radius: 3px;
+}

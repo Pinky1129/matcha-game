@@ -1,0 +1,6 @@
+{
+  "name": "今日抹茶研究所 3D",
+  "description": "京都職人茶室・五感手刷抹茶體驗。在 3D 茶席間親手篩粉、控溫注水、W 字點茶與漸層特調，解鎖 20 款特調圖鑑與突發茶室事件。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
